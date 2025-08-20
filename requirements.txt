@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-jenkins
+requests
+pygithub
+docker
+python-multipart
+python-dotenv
+aiohttp
