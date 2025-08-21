@@ -30,10 +30,10 @@ class MergeRequest(BaseModel):
 class BuildRequest(BaseModel):
     job_name: str
     parameters: Optional[Dict[str, str]] = None
-    branch: str
 
 class DockerDeployRequest(BaseModel):
     image_name: str
     tag: str
     port_mapping: Dict[str, str]
     environment_vars: Optional[Dict[str, str]] = None
+    container_name: Optional[str] = None

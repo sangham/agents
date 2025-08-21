@@ -59,3 +59,11 @@ async def create_merge_request(repo: str, title: str, head: str, base: str):
     if not result:
         raise HTTPException(status_code=400, detail="Failed to create merge request")
     return result
+
+@router.get("/test-access/{repo_name}")
+async def test_repo_access(repo_name: str):
+    """Test if we can access a repository"""
+    repo_info = github_handler.get_repo_info(repo_name)
+    if not repo_info:
+        raise HTTPException(status_code=404, detail="Repository not found or inaccessible")
+    return repo_info

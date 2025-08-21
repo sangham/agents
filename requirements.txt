@@ -7,3 +7,8 @@ docker
 python-multipart
 python-dotenv
 aiohttp
+# pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+pytest-mock==3.12.0
+requests-mock==1.11.0
